@@ -1,0 +1,28 @@
+/* ProductDetails.css */
+.text-orange {
+    color: #ff9900;
+}
+
+.cursor-pointer {
+    cursor: pointer;
+}
+
+.product-details-table td {
+    vertical-align: middle;
+}
+
+.product-details-table tr:last-child {
+    border-bottom: none !important;
+}
+
+.product-main-image {
+    overflow: hidden;
+}
+
+.product-main-image img {
+    transition: transform 0.3s ease;
+}
+
+.product-main-image:hover img {
+    transform: scale(1.02);
+}

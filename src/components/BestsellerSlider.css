@@ -1,0 +1,35 @@
+/* BestsellerSlider.css */
+.product-slider-container {
+    display: flex;
+    overflow-x: auto;
+    gap: 20px;
+    padding-bottom: 20px;
+    /* Hide scrollbar or give space */
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    /* Firefox */
+    -ms-overflow-style: none;
+    /* IE 10+ */
+}
+
+.product-slider-container::-webkit-scrollbar {
+    display: none;
+    /* Chrome/Safari/Webkit */
+}
+
+.product-card {
+    min-width: 280px;
+    max-width: 280px;
+    flex: 0 0 auto;
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-img {
+    height: 350px;
+    object-fit: cover;
+    background-color: #f8f9fa;
+}
